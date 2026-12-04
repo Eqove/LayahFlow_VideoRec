@@ -5,7 +5,7 @@
 
 **Context.** Two-week Windows beta; audio reliability and file size matter most; MIT OpenScreen already has a working Windows capture helper that links only system libraries.
 
-**Decision.** Own Electron + React + TypeScript app. Vendor `electron/native/wgc-capture` from OpenScreen at a pinned commit into `native/windows/capture-helper/`, keeping its MIT notice, and extend it. Do not copy its UI, branding or editor.
+**Decision.** Own Electron + React + TypeScript app. Vendor `electron/native/wgc-capture` from OpenScreen at the v2.4.0 commit `eb36b98b205b0b28e69935570f72267fd05b689c` into `native/windows/capture-helper/`, keeping its MIT notice, and extend it. Do not copy its UI, branding or editor.
 
 **Consequences.** Faster start; we own a C++ fork; upstream fixes are ported by hand.
 

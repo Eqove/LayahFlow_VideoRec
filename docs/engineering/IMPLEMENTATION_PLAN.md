@@ -6,28 +6,36 @@ Assumptions: one full-time developer with Electron/TypeScript and working C++ (A
 
 Proposed dates: **Mon 2026-12-07 to Fri 2026-12-18**.
 
-## Spikes (throwaway where possible)
-| ID | Question | Day | Fail means |
-|---|---|---|---|
-| S1 | Does the pinned helper build alone and record screen + system + mic? | 1 | replan |
-| S2 | Can we add loopback device choice and level events? | 2 | replan scope/date |
-| S3 | Kill mid-recording: is the file playable and seekable? Repair method? | 2-3 | add remux/repair |
-| S4 | Process loopback with meeting apps and browsers | 2 | defer app audio |
+## Day 2 go/no-go (strict)
+Days 1-2 are verification only. Install the toolchain beforehand. Full implementation does not start until every item passes with recorded evidence.
+
+| # | Must be shown | Pass evidence |
+|---|---|---|
+| G1 | Pinned helper builds from a clean checkout | build log, binary runs |
+| G2 | Screen recording works (display and window) | files plus ffprobe output |
+| G3 | System audio and microphone are captured | audible playback, both present |
+| G4 | A chosen **non-default** output device can be captured | signal from that device only |
+| G5 | MP4 plays and seeks; after killing the process it is playable or repairable | player checks, seconds lost |
+| G6 | Encoding and file-size measurements exist | at least documents and fast-motion clips: MB/5 min, encoder, rate-control mode, CPU/GPU |
+
+**If any item fails:** stop, write the result into this file, and put a revised architecture or date to the founder. Options: narrow the scope, extend the schedule, or the reduced browser-capture fallback in [TECH_STACK_EVALUATION.md](../architecture/TECH_STACK_EVALUATION.md). Do not continue on hope.
+
+Alongside the gate: process-loopback spike for application audio (P1). It does not block the gate; decide by day 5.
 
 ## Schedule
 | Day | Work | Exit check |
 |---|---|---|
-| 1 | Scaffold app, secure IPC, S1 | helper records from a script |
-| 2 | S2, S4; start S3 | **go/no-go on architecture** |
-| 3 | Session state machine, journal, folder choice, source picker | record/stop from UI |
-| 4 | Audio setup screen: devices, meters, summary | meeting audio verified on a headset |
-| 5 | Pause, mute, toolbar, capture exclusion, shortcuts, tray; S4 decision | full control loop |
-| 6 | Webcam; presets, resolution, FPS, encoder fallback | **feature check: apply cut order** |
+| 1 | G1-G3 | helper records from a script |
+| 2 | G4-G6 | **go/no-go** |
+| 3 | App scaffold, secure IPC, session state, journal, folder choice, source picker | record/stop from UI |
+| 4 | Audio setup: devices, level events, meters, summary | meeting audio checked on a headset |
+| 5 | Pause, mute, toolbar, capture exclusion, shortcuts, tray; app-audio decision | full control loop |
+| 6 | Webcam burn-in and toggle; quality mode, presets, resolution, FPS, fallback | **feature check: apply cut order** |
 | 7 | Disk monitoring, silence and device-loss warnings | fault cases pass |
 | 8 | Recovery screen, test recording, minimal library | kill test passes |
-| 9 | Installer, benchmarks, compatibility matrix, 3-hour soak | **feature freeze** at day start |
+| 9 | Installer, full benchmarks, compatibility matrix, 3-hour soak | **feature freeze** at day start |
 | 10 | Fix, release checklist, beta build | go/no-go |
 
-There is little buffer. Webcam changes and the helper's size are the likeliest overruns; follow the cut order in [V1_SCOPE.md](../product/V1_SCOPE.md) at day 6. Slipping a week is better than shipping data loss.
+There is no buffer: scaffolding moved to day 3 to protect the gate, and the [audit](../research/OPENSCREEN_TECHNICAL_AUDIT.md) shows five helper changes. Webcam and rate control are the likeliest overruns; apply the cut order in [V1_SCOPE.md](../product/V1_SCOPE.md) at day 6. Slipping is better than shipping data loss. Each day's work reaches `main` only through a PR ([GIT_WORKFLOW.md](GIT_WORKFLOW.md)).
 
 Not in the sprint: all P2, and P1 unless its gate passes early.

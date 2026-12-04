@@ -23,10 +23,11 @@ Rule: if recording reliability is at risk, cut features, not tests.
 | P0-16 | 10-second test recording with playback | same pipeline as real recording |
 | P0-17 | Minimal library: list the folder's recordings; play, show in Explorer, delete to Recycle Bin on confirm | |
 | P0-18 | No watermark, account, time limit, network calls | |
+| P0-19 | Quality-based encoding, capped VBR where unsupported | storage efficiency is core |
 
 ## P1 — valuable, deferrable
 - **Application-specific audio.** Spike on day 2; include only if it passes the go/no-go in [AUDIO_CAPTURE_ARCHITECTURE.md](../architecture/AUDIO_CAPTURE_ARCHITECTURE.md).
-- **HEVC option.** Requested as must-have; proposed as P1 because the reused helper has no HEVC, encoder and playback support vary by machine, and licensing is unsettled. **Needs founder approval.**
+- **HEVC option.** P1 per founder direction (Phase 0.1): the reused helper has no HEVC, encoder and playback support vary, licensing is unsettled.
 - Webcam drag-to-position and resize; countdown; separate audio tracks; rename in library.
 
 ## P2 — future

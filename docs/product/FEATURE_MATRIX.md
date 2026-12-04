@@ -21,14 +21,14 @@ Columns: OBS · SX ShareX · OS OpenScreen 2.4.0 · DC DemoCreator · LM Loom ·
 | Live level meters | Y(i) | ? | P mic | ? | ? | ? | ? | ? | **P0** system+mic |
 | No-signal warning | ? | ? | ? | ? | ? | ? | ? | ? | **P0** |
 | Built-in short audio test | ? | ? | ? | ? | ? | ? | ? | ? | **P0** |
-| Webcam overlay | Y | ? | Y | Y | Y | Y | Y | Y | **P0** |
+| Webcam overlay | Y | ? | Y separate file, editor composite | Y | Y | Y | Y | Y | **P0** |
 | Floating compact controls | P docks | ? | Y | ? | P camera bubble | ? | ? | ? | **P0** |
 | Controls excluded from capture | ? | ? | P Win11 22H2+ | ? | ? | ? | Y exclude option | ? | **P0** Win10 2004+ |
 | Pause/resume | ? | P issue reported | Y | Y F9 | Y | ? | Y hotkey | ? | **P0** |
-| Global shortcuts | ? | Y(i) | ? | Y F9/F10 | Y | ? | Y | ? | **P0** |
+| Global shortcuts | ? | Y(i) | P open-app only found | Y F9/F10 | Y | ? | Y | ? | **P0** |
 | MP4 without editor/export step | Y | Y(i) | P editor opens | ? | N cloud/HLS | ? | Y(i) | N TREC (i) | **P0** |
 | Crash-resilient container | Y hybrid MP4 | ? | Y fMP4 | ? | ? | ? | ? | ? | **P0** |
-| Recovery UI for interrupted files | ? | ? | ? | ? | ? | ? | ? | ? | **P0** |
+| Recovery UI for interrupted files | ? | ? | P failed-stop salvage | ? | ? | ? | ? | ? | **P0** |
 | Choose output folder | Y | ? | Y | ? | N cloud (i) | ? | Y | ? | **P0** at first run |
 | Free space shown / monitored | ? | ? | P 500 MB pre-check | ? | ? | ? | ? | ? | **P0** continuous |
 | H.264 | Y | Y | Y | ? | Y | Y(i) MP4 | Y | ? | **P0** |

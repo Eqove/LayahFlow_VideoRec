@@ -1,6 +1,10 @@
 # Audio capture architecture
 
-## Two different things
+## Priorities
+- **P0:** system audio, output-device selection, microphone selection, live signal monitoring, silence detection, short test recording.
+- **P1:** application-specific audio, only if feasible and compatible (gate below).
+
+## System output capture vs process-specific capture
 | | Endpoint loopback (P0) | Process loopback (P1) |
 |---|---|---|
 | Captures | everything mixed on **one output device** | one process tree, or everything except it |
@@ -16,7 +20,7 @@ Meeting apps can play to a device other than the Windows default (for example a 
 2. Preselect the default, and flag when the communications default differs.
 3. Warn during recording if the chosen device is silent while another has signal (P1).
 
-The upstream helper opens only the default render endpoint [OS3]; device selection is new work.
+The upstream application and helper use only the default render endpoint, and upstream meters only the microphone ([audit](../research/OPENSCREEN_TECHNICAL_AUDIT.md)). Output-device selection and system-audio metering are new work.
 
 ## Mixing and format
 48 kHz stereo, one AAC-LC track, resample each source, clip protection. Separate tracks are P1. Mic and speakers together without headphones can echo: tell the user to use headphones; no echo cancellation in V1.
@@ -33,6 +37,19 @@ Upstream's optional 19 kHz keep-alive tone for headsets that power down [OS2] sh
 
 ## Process loopback go/no-go (spike S4, day 2; decide day 5)
 Pass all of: Chrome, Edge, Zoom, desktop Teams and a browser Meet call each produce signal on Windows 11; 60 minutes without glitches; mixes with mic in sync; clean fallback where unsupported. Otherwise defer.
+
+## Test matrix (P0 unless marked)
+**Not run.** Results go in [AUDIO_COMPATIBILITY_MATRIX.md](../qa/AUDIO_COMPATIBILITY_MATRIX.md).
+
+| App | Default output | Non-default / headset output | With mic | 60 min | Process capture (P1) |
+|---|---|---|---|---|---|
+| Chrome (video) | signal | signal | in sync | no glitches | only Chrome heard |
+| Edge (video) | signal | signal | in sync | no glitches | only Edge heard |
+| Google Meet (Chrome and Edge) | remote voice | remote voice | both voices | no glitches | browser tree captured |
+| Zoom desktop | remote voice | remote voice on app-selected device | both voices | no glitches | Zoom captured |
+| Teams desktop | remote voice | remote voice on app-selected device | both voices | no glitches | may fail: subprocess audio [OBS8] |
+
+Meeting tests need a second participant. Each pass records app version, Windows build and device.
 
 ## Limitations to state in the product
 DRM-protected audio, exclusive-mode apps, some app-internal subprocess audio, muted or other-device output, Bluetooth headsets changing quality when their mic is used, drivers.

@@ -1,6 +1,7 @@
 # Project structure
 
 ```
+CLAUDE.md                   standing instructions for AI-assisted work
 docs/                       source of truth (tracked)
 src/main/                   Electron main: state, storage, helper lifecycle
 src/preload/                typed bridge

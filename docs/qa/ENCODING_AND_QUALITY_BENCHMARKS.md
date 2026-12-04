@@ -2,14 +2,10 @@
 
 **No results yet.**
 
-## Clips (scripted, 5 minutes each)
-Static document with small text · code editor typing and scrolling · slide lecture with webcam · browser video / fast motion · video call grid.
+## What to run
+Content types, metrics and pass rule: [benchmark matrix](../architecture/VIDEO_ENCODING_AND_COMPRESSION.md#benchmark-matrix). Vary preset, 720p/1080p/original and 30/60 FPS. HEVC later against H.264.
 
-## Matrix
-Encoder (NVENC, Quick Sync, AMF, Microsoft software) × preset × 720p/1080p/original × 30/60. HEVC later against H.264.
-
-## Record
-File size, GB/hour, average and peak bitrate, rate-control mode actually seen, CPU, GPU, memory, dropped frames, keyframe interval.
+Also record: GB/hour, peak bitrate, rate-control mode actually seen, memory, dropped frames, keyframe interval.
 
 ## Quality
 - Side-by-side at 100% zoom: 10 pt text, thin lines, coloured text, scrolling.
@@ -19,5 +15,5 @@ File size, GB/hour, average and peak bitrate, rate-control mode actually seen, C
 ## Acceptance (proposed)
 Balanced: all 10 pt text legible; static clips well under the preset average; motion clip within the ceiling; CPU under 15% with hardware encoder. Compare size and legibility with OBS and OpenScreen defaults on the same clips before making any "smaller files" statement.
 
-| Date | Machine | Encoder | Settings | Clip | MB/5 min | CPU % | Drops | Text OK? |
-|---|---|---|---|---|---|---|---|---|
+| Date | Machine | Encoder | Settings | Content | MB/5 min | CPU % | GPU % | Drops | Text OK? | Plays/seeks? |
+|---|---|---|---|---|---|---|---|---|---|---|

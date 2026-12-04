@@ -42,7 +42,7 @@ How they were read: **P** = primary page fetched; **S** = seen only through a we
 | CT5 | P | https://support.techsmith.com/hc/en-us/articles/10484374044301-Use-GPU-Encoding-With-Camtasia-Editor-Windows |
 | CT6 | S | https://www.techsmith.com/store/camtasia (USD prices from search) |
 
-## OpenScreen (code read at commit dcc56c7146358910b16f09a2d71a6f06309acbc0)
+## OpenScreen (audit pinned to v2.4.0, commit eb36b98b205b0b28e69935570f72267fd05b689c; links below show current main)
 
 | ID | Type | URL |
 |---|---|---|

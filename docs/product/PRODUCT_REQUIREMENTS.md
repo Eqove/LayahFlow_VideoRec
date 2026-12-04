@@ -38,7 +38,7 @@ Priorities and IDs: [V1_SCOPE.md](V1_SCOPE.md). Thresholds marked * are proposal
 
 ## Encoding (P0-13, 14)
 - See [VIDEO_ENCODING_AND_COMPRESSION.md](../architecture/VIDEO_ENCODING_AND_COMPRESSION.md).
-- Show estimated GB/hour next to each preset, labelled as an estimate.
+- Show estimated GB/hour next to each preset, labelled as an estimate and based on measured recordings once available.
 
 ## Non-functional*
 - Recording 1080p30 on a mid-range laptop with hardware encoder: CPU under 15%, memory under 500 MB, dropped frames under 0.5%.
