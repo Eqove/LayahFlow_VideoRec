@@ -1,0 +1,84 @@
+# dependencies and build output
+node_modules/
+dist/
+dist-electron/
+build/
+out/
+release/
+coverage/
+
+# native build output
+native/**/bin/
+native/**/obj/
+native/**/x64/
+native/**/CMakeFiles/
+CMakeCache.txt
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.exp
+*.node
+
+# installers and packages
+*.msi
+*.msix
+*.appx
+*.blockmap
+
+# caches and logs
+.cache/
+.vite/
+.eslintcache
+*.tsbuildinfo
+*.log
+logs/
+
+# secrets
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+
+# recordings, test outputs, recording fragments
+/recordings/
+/test-output/
+*.mp4
+*.m4s
+*.m4a
+*.mkv
+*.webm
+*.mov
+*.avi
+*.part
+*.partial
+*.h264
+*.h265
+*.aac
+*.wav
+*.tmp
+
+# intentionally versioned small fixtures
+!tests/fixtures/**/*.mp4
+!tests/fixtures/**/*.wav
+!tests/fixtures/**/*.aac
+!tests/fixtures/**/*.mkv
+!tests/fixtures/**/*.webm
+
+# editor and OS clutter
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.vs/
+*.swp
+*.suo
+*.user
+.claude/settings.local.json
+Thumbs.db
+Desktop.ini
+.DS_Store
