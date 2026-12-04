@@ -30,12 +30,10 @@ git merge origin/main --allow-unrelated-histories
 ```
 Resolve the README by keeping the project's version, push `betadev`, open the PR. Everything is then reviewed, with no history rewritten. The merge is needed because the two histories share no commit.
 
-**Alternative:** the owner personally pushes the Phase 0 commit as the first `main` (`git push origin 96b51e3:refs/heads/main`). Simpler, but Phase 0 reaches `main` without a PR.
+**Alternative:** the owner personally pushes the Phase 0 commit as the first `main` (`git push origin a151dce:refs/heads/main`). Simpler, but Phase 0 reaches `main` without a PR.
 
 ## Before the first push
-Commit `96b51e3` carries a `Co-Authored-By: Claude` line, created before this rule. Pushing it as is would publish Claude as a co-author. Rewording it is possible only while unpushed, changes the hashes of it and later commits, and needs the owner's explicit approval.
-
-Also note the repository is public.
+The Phase 0 commit is now `a151dce`. With the owner's approval, it and the following commit were recreated while unpushed to remove an AI co-author line; file contents are unchanged. Note that the repository is public.
 
 ## Tooling
 GitHub CLI is not installed on the development machine. Open PRs in the web UI, or install and sign in to `gh`.

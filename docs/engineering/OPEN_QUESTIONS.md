@@ -11,7 +11,7 @@
 6. The GitHub repository is **public**: are these documents, including roadmap and monetisation, fine to publish?
 7. Which licence for LayahFlow Capture (proprietary, MIT, other)? No LICENSE file yet, so default copyright applies.
 
-8a. Initial `main` branch on GitHub, and the Claude co-author line in commit `96b51e3`: see [GIT_WORKFLOW.md](GIT_WORKFLOW.md).
+8a. Initial `main` branch on GitHub: see [GIT_WORKFLOW.md](GIT_WORKFLOW.md).
 
 ## Before release
 8. Code-signing certificate?
