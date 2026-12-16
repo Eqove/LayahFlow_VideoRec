@@ -63,6 +63,9 @@ logs/
 *.wav
 *.tmp
 
+# local scratch work (third-party source, build output, test recordings)
+.tmp/
+
 # intentionally versioned small fixtures
 !tests/fixtures/**/*.mp4
 !tests/fixtures/**/*.wav

@@ -86,5 +86,11 @@ How they were read: **P** = primary page fetched; **S** = seen only through a we
 | CON | S | https://help.gong.io/docs/understanding-recording-consent.md |
 | UF1 | S | https://learn.microsoft.com/en-us/answers/a/7499866 (and related Microsoft Q&A threads on missing system audio) |
 
+Accessed 2026-12-16:
+
+| ID | Type | URL |
+|---|---|---|
+| SAC1 | S | https://support.microsoft.com/en-us/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions |
+
 ## Not reached
 ShareX screen-recording docs page (404), several vendor URLs that 404ed (alternates above), Reddit (no results surfaced).

@@ -17,6 +17,7 @@ L/I: likelihood and impact (H/M/L), judgement.
 | Little differentiation from free tools | M | H | validate audio and size claims; interviews |
 | Codec patent exposure | ? | H | legal advice before commercial release |
 | Licence breach on reuse | L | H | keep MIT notice; no GPL code; audit before release |
-| Unsigned installer warnings | H | M | signing decision |
+| Smart App Control blocks unsigned helper and installer (observed 2026-12-16, [results](IMPLEMENTATION_PLAN.md#feasibility-results-2026-12-16)) | H | H | decide signing before beta; blocks development on PCs that have it on |
+| Unsigned installer warnings (SmartScreen) | H | M | signing decision |
 | No second GPU vendor to test | M | M | recruit beta testers; label untested |
 | Public repository exposes strategy | H | L-M | founder decides before push |

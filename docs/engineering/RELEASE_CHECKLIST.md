@@ -10,6 +10,6 @@
 - [ ] Install, upgrade, uninstall: recordings untouched
 - [ ] Third-party notices included (OpenScreen MIT, Electron/Chromium)
 - [ ] Product's own licence decided and file added
-- [ ] Signed installer, or SmartScreen warning explained to testers
+- [ ] Signed installer and helper, or testers told that SmartScreen warns and Smart App Control blocks unsigned builds [SAC1]
 - [ ] Known limitations and consent reminder written
 - [ ] Version tagged; feedback channel stated

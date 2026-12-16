@@ -2,7 +2,7 @@
 
 Inspected 2026-12-04: latest stable release **v2.4.0** (published 2026-11-23), commit **`eb36b98b205b0b28e69935570f72267fd05b689c`**. Line numbers refer to that commit.
 
-**Method and limits.** Source read over HTTPS; nothing cloned, built, run, saved into or copied to this repository. Files under `src/`, `electron/` and `crates/` were pattern-searched and the relevant sections read. This is not a line-by-line review. "Not found" means the search found nothing, not proof of absence. **No behaviour below has been tested.**
+**Method and limits.** Source read over HTTPS; nothing cloned, built, run, saved into or copied to this repository. Files under `src/`, `electron/` and `crates/` were pattern-searched and the relevant sections read. This is not a line-by-line review. "Not found" means the search found nothing, not proof of absence. **No behaviour below has been tested.** Update 2026-12-16: the helper compiles with MSVC and the Windows SDK alone but has not been run ([results](../engineering/IMPLEMENTATION_PLAN.md#feasibility-results-2026-12-16)).
 
 ## Project
 - `getopenscreen/openscreen`, continuing `siddharthvaddem/openscreen` [OS1, OS13]. MIT [OS1].
