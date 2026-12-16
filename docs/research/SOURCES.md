@@ -91,6 +91,9 @@ Accessed 2026-12-16:
 | ID | Type | URL |
 |---|---|---|
 | SAC1 | S | https://support.microsoft.com/en-us/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions |
+| SAC2 | P | https://learn.microsoft.com/en-us/windows/apps/develop/smart-app-control/code-signing-for-smart-app-control |
+| CS1 | P | https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/code-signing-options |
+| AS1 | P | https://learn.microsoft.com/en-us/azure/artifact-signing/quickstart |
 
 ## Not reached
 ShareX screen-recording docs page (404), several vendor URLs that 404ed (alternates above), Reddit (no results surfaced).

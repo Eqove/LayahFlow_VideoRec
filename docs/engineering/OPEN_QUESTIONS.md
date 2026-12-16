@@ -1,7 +1,7 @@
 # Open questions
 
 ## Blockers before implementation
-0. **Feasibility is blocked by Smart App Control** on the development PC: turn it off, use another PC, or pay for signing? ([results](IMPLEMENTATION_PLAN.md#feasibility-results-2026-12-16))
+0. **Which test environment?** Smart App Control blocks the unsigned helper and stays on for the primary PC. Another Windows PC, or a signing certificate? ([results](IMPLEMENTATION_PLAN.md#feasibility-results-2026-12-16))
 1. Approve the hybrid architecture ([ADR 0001](../decisions/0001-hybrid-architecture.md))?
 2. Who builds it, and is C++ capacity available? What are the new dates?
 3. ~~HEVC and application audio as P1?~~ Resolved in Phase 0.1: both P1.
